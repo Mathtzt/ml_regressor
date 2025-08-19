@@ -1,0 +1,15 @@
+{
+  "name": "Ml-Regressor",
+  "dockerFile": "../Dockerfile",
+  "context": "..",
+  "runArgs": ["--init"],
+
+  // Monta o workspace dentro do container
+  "workspaceFolder": "/app",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/app,type=bind,consistency=cached",
+
+  // Abre sempre em modo terminal interativo
+  "overrideCommand": true,
+  "postCreateCommand": "poetry install",
+  "containerUser": "root"
+}

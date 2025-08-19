@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "ml-regressor"
+version = "0.1.0"
+description = "Projeto para estruturação de pipeline genérico para trabalhos de regressão."
+authors = ["Matheus Ferreira do E Santo <matheus.santo@lps.ufrj.br>"]
+readme = "README.md"
+packages = [{include = "ml_regressor", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "3.10.11"
+pandas = "^2.3.1"
+matplotlib = "^3.10.5"
+scikit-learn = "^1.7.1"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+black = "^24.0.0"
+isort = "^5.12.0"
+mypy = "^1.0.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

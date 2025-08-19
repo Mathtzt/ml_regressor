@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  app:
+    build: .
+    container_name: ml_regressor
+    volumes:
+      - .:/app
+    command: poetry run python -m src.ml_regressor
